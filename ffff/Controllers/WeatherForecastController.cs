@@ -29,6 +29,7 @@ namespace ffff.Controllers
                 Summary = Summaries[Random.Shared.Next(Summaries.Length)]
             })
             .ToArray();
+            ///hieu ngu cac 1213123
         }
     }
 }
