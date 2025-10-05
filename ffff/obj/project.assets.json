@@ -475,11 +475,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\chaun\\source\\repos\\ffff\\ffff\\ffff.csproj",
+      "projectUniqueName": "D:\\sdsds\\ffff\\ffff\\ffff.csproj",
       "projectName": "ffff",
-      "projectPath": "C:\\Users\\chaun\\source\\repos\\ffff\\ffff\\ffff.csproj",
+      "projectPath": "D:\\sdsds\\ffff\\ffff\\ffff.csproj",
       "packagesPath": "C:\\Users\\chaun\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\chaun\\source\\repos\\ffff\\ffff\\obj\\",
+      "outputPath": "D:\\sdsds\\ffff\\ffff\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
